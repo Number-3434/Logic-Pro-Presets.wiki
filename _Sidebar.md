@@ -1,2 +1,0 @@
-<img width="60" alt="image" align="center" src="https://github.com/Number-3434/Logic-Pro-Presets/assets/115815794/f3a63aed-5e3d-453e-9a15-e41ce7867fc4"> <br/> &nbsp;&nbsp;&nbsp;&nbsp; __Logic Pro__ &nbsp;&nbsp;&nbsp;&nbsp; | <h3>Logic Pro X</h3> <hr/> <div align="left">[Logic Pro Website](https://www.apple.com/logic-pro) <br/> [__Try Logic Pro__](https://www.apple.com/logic-pro/trial) <br/> [__Download Logic Pro__](https://apps.apple.com/gb/app/logic-pro/id634148309?mt=12) </div> <br/><br/>
-:-:|:-:
